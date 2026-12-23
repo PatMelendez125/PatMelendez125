@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey folks, I'm PatMelendez125 🪐
 
-<!--
-**PatMelendez125/PatMelendez125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Go & Docker
 
-Here are some ideas to get you started:
+> Hey there! I'm an open-source maintainer. Writes Bash. Enjoys game dev. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I own more keyboards than desks.
+- 🎯 Interested in testing and databases
+- 📍 Based in Houston, USA
+- Go & PostgreSQL, Swift, Scala, Perl, Kotlin, JavaScript & React, C & Linux
+- Into pixel art and board games
+- Usually outside when the weather cooperates
+- testing
+- databases
+- CLI design
